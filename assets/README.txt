@@ -1,0 +1,1 @@
+Place UI mockups, logos, icons, and screenshots in this folder.
