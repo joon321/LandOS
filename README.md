@@ -1,17 +1,14 @@
 # LandOS
 
-LandOS is an AI operating system for independent landlords managing 1–100 rental units.
+LandOS is an AI-first residential property operations platform for organizations managing 1–100 U.S. long-term rental units.
 
-## Vision
-Help landlords manage properties through AI-first workflows instead of traditional property management software.
+Initial users:
+- Independent landlords
+- Professional landlords
+- Small ownership groups
 
-## Initial Tech Stack
-- React Native (Expo)
-- Next.js
-- TypeScript
-- Supabase
-- OpenAI Realtime API
-- Twilio
-- Stripe
+Future users:
+- Small property management companies
+- Larger residential operators
 
-See the docs folder for architecture and implementation details.
+The MVP helps users self-manage properties by organizing operations, coordinating maintenance, searching documents, tracking rent status, and using AI for summaries, drafts, and recommendations while keeping consequential decisions under human control.
